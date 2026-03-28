@@ -1,0 +1,40 @@
+body {
+    background: #e9e9e9;
+    text-align: center;
+    font-family: Arial;
+}
+
+h1 {
+    font-family: "Times New Roman";
+    font-size: 42px;
+}
+
+.box {
+    background: #f3f3f3;
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+}
+
+input {
+    width: 120px;
+    height: 35px;
+    margin: 5px;
+    padding-left: 10px;
+}
+
+button {
+    display: block;
+    margin: 15px auto;
+    width: 120px;
+    height: 50px;
+    background: #1f6feb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#result {
+    font-size: 28px;
+}
