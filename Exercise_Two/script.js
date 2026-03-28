@@ -1,37 +1,49 @@
-//Assign grades
+// ------------------------------
+// Exercise 1 - Letter Grade
+// ------------------------------
 
-myScore =
+//Sir, The Exercise not mentioned about get a user input. so I will go with a default value.
 
-//Print Triangle with twos
+let myScore = 85;
 
-console.log("Triangle")
-
-let two = "2"
-
-for (let i = 0; i < 10; i++) {
-    if (i === 0) {
-        console.log(two)
-    }
-    two = two + "2"
-    console.log(two);
+if (myScore > 90) {
+    console.log("A");
+} else if (myScore >= 80 && myScore <= 90) {
+    console.log("B");
+} else {
+    console.log("C");
 }
 
-//Fibonacci sequence
 
-console.log("Fibonacci")
+// ------------------------------
+// Exercise 2 - Triangle Pattern
+// ------------------------------
 
-let a = 0
-let b = 1
+let triangleValue = "";
 
-for (let i = 0; i < 5; i++) {
-    if (i === 0){
-        console.log(a)
-    }else if (i === 1){
-        console.log(b)
-    }
-        let value = a + b;
-        a = b;
-        b = value
-        console.log(b);
+for (let i = 1; i <= 10; i++) {
+    triangleValue = triangleValue + "2";
+    console.log(triangleValue);
 }
 
+
+// ------------------------------
+// Exercise 3 - Fibonacci Sequence
+// ------------------------------
+
+let num1 = 0;
+let num2 = 1;
+let nextNum;
+
+for (let i = 1; i <= 5; i++) {
+    if (i === 1) {
+        console.log(num1);
+    } else if (i === 2) {
+        console.log(num2);
+    } else {
+        nextNum = num1 + num2;
+        console.log(nextNum);
+        num1 = num2;
+        num2 = nextNum;
+    }
+}
